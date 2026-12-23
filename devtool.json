@@ -12,8 +12,8 @@
 		"openapi",
 		"openapi3"
 	],
-	"coverage": 0,
-	"devtoolVersion": "v0.0.0-20261223195018-88bf4f441d21",
+	"coverage": 83.3,
+	"devtoolVersion": "v0.0.0-20261223195821-c398b4e294cc",
 	"kind": "apilib",
 	"private": true,
 	"tools": {
