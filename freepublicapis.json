@@ -1,0 +1,10 @@
+{
+  "id": 730,
+  "emoji": "🛡️",
+  "title": "BelkaVPN API",
+  "description": "The BelkaVPN API allows users to bypass geographical restrictions and website filters, ensuring access to blocked social media platforms while traveling abroad. It provides functionality for retrieving a list of proxy servers and managing connection preferences.",
+  "documentation": "https://github.com/l0v3m0n3y/belkavpn",
+  "methods": 1,
+  "health": 95,
+  "source": "https://freepublicapis.com/belkavpn-api"
+}

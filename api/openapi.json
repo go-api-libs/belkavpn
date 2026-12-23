@@ -1,0 +1,12 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "BelkaVPN API",
+    "description": "The BelkaVPN API allows users to bypass geographical restrictions and website filters, ensuring access to blocked social media platforms while traveling abroad. It provides functionality for retrieving a list of proxy servers and managing connection preferences.",
+    "version": "0.0.1"
+  },
+  "externalDocs": {
+    "description": "API documentation",
+    "url": "https://github.com/l0v3m0n3y/belkavpn"
+  }
+}

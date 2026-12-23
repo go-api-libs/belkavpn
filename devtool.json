@@ -1,0 +1,27 @@
+{
+	"description": "Go library for the BelkaVPN API. The BelkaVPN API allows users to bypass geographical restrictions and website filters, ensuring access to blocked social media platforms while traveling abroad. It provides functionality for retrieving a list of proxy servers and managing connection preferences.",
+	"topics": [
+		"api",
+		"api-client",
+		"api-library",
+		"belkavpn",
+		"belkavpn-api",
+		"go",
+		"golang",
+		"integration",
+		"openapi",
+		"openapi3"
+	],
+	"coverage": 0,
+	"devtoolVersion": "v0.0.0-20261223195018-88bf4f441d21",
+	"kind": "apilib",
+	"private": true,
+	"tools": {
+		"golangci-lint": "v2.16.0",
+		"govulncheck": "v1.11.0",
+		"pkgsite": "v0.8.0"
+	},
+	"apilib": {
+		"debug": true
+	}
+}

@@ -1,0 +1,14 @@
+[
+	{
+		"request": {
+			"method": "GET",
+			"url": "https://api.belkavpn.com/socks"
+		}
+	},
+	{
+		"request": {
+			"method": "GET",
+			"url": "https://api.belkavpn.com/socks/0"
+		}
+	}
+]
