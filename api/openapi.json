@@ -2,8 +2,137 @@
   "openapi": "3.1.0",
   "info": {
     "title": "BelkaVPN API",
-    "description": "The BelkaVPN API allows users to bypass geographical restrictions and website filters, ensuring access to blocked social media platforms while traveling abroad. It provides functionality for retrieving a list of proxy servers and managing connection preferences.",
+    "description": "The API of BelkaVPN, a VPN service, as far as a community client shows it: the list of the service's SOCKS5 proxy servers. The service does not document it.",
     "version": "0.0.1"
+  },
+  "servers": [
+    {
+      "url": "https://api.belkavpn.com"
+    }
+  ],
+  "paths": {
+    "/socks": {
+      "get": {
+        "summary": "List the SOCKS5 proxy servers",
+        "description": "Returns every SOCKS5 proxy server of the service, free and paid. It takes no parameters.",
+        "operationId": "ListSocksServers",
+        "responses": {
+          "200": {
+            "$ref": "#/components/responses/SocksServerList"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "SocksServer": {
+        "description": "A SOCKS5 proxy server.",
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "The server's ID.",
+            "type": "integer",
+            "example": 243
+          },
+          "name": {
+            "description": "The server's label: its country, on some with a region in brackets or a suffix such as 10GB.",
+            "type": "string",
+            "example": "United States (Virginia)"
+          },
+          "ip": {
+            "description": "The server's address.",
+            "type": "string",
+            "format": "ipv4",
+            "example": "199.127.153.212"
+          },
+          "port": {
+            "description": "The port the server listens on.",
+            "type": "integer",
+            "example": 1080
+          },
+          "country_code": {
+            "description": "The two-letter code of the server's country, in lower case.",
+            "type": "string",
+            "example": "us"
+          },
+          "active": {
+            "description": "1 in every server recorded.",
+            "type": "integer",
+            "example": 1
+          },
+          "best": {
+            "description": "0 in every server recorded.",
+            "type": "integer",
+            "example": 0
+          },
+          "type": {
+            "$ref": "#/components/schemas/SocksServerType"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "ip",
+          "port",
+          "country_code",
+          "active",
+          "best",
+          "type"
+        ]
+      },
+      "SocksServerList": {
+        "description": "The answer to listing the SOCKS5 proxy servers.",
+        "type": "object",
+        "properties": {
+          "error": {
+            "description": "Whether the call failed: false in every answer recorded.",
+            "type": "boolean"
+          },
+          "data": {
+            "$ref": "#/components/schemas/SocksServers"
+          },
+          "message": {
+            "description": "What the API says of the call.",
+            "type": "string",
+            "example": "Socks5 servers fetched"
+          }
+        },
+        "required": [
+          "error",
+          "data",
+          "message"
+        ]
+      },
+      "SocksServerType": {
+        "description": "The tier a server is offered in.",
+        "type": "string",
+        "enum": [
+          "free",
+          "paid"
+        ],
+        "example": "free"
+      },
+      "SocksServers": {
+        "description": "The SOCKS5 proxy servers, in the order the API lists them.",
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/SocksServer"
+        }
+      }
+    },
+    "responses": {
+      "SocksServerList": {
+        "description": "The SOCKS5 proxy servers.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/SocksServerList"
+            }
+          }
+        }
+      }
+    }
   },
   "externalDocs": {
     "description": "API documentation",
