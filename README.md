@@ -55,3 +55,9 @@ func main() {
 ### Errors
 
 The call takes no input, so nothing a caller passes makes it fail, and the specification declares no error. An answer other than 200 comes back as an `*api.Error`, of `github.com/go-api-libs/api`, holding the response.
+
+## Additional Information
+
+- [**API documentation**](https://github.com/l0v3m0n3y/belkavpn): The official API documentation.
+- [**OpenAPI Specification**](./api/openapi.json): The OpenAPI 3.1.0 specification.
+- [**freepublicapis.com**](https://freepublicapis.com/belkavpn-api): The catalog this library was started from.
