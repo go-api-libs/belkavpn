@@ -3,7 +3,11 @@
 
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1.0-blue)](./api/openapi.json) [![Official Documentation](https://img.shields.io/badge/docs-API-blue)](https://github.com/l0v3m0n3y/belkavpn) ![API Health](https://img.shields.io/badge/API_health-95%25-brightgreen) [![Go Reference](https://pkg.go.dev/badge/github.com/go-api-libs/belkavpn.svg)](https://pkg.go.dev/github.com/go-api-libs/belkavpn) ![Code Coverage](https://img.shields.io/badge/coverage-83%25-green) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
-A Go client for the server list of [BelkaVPN](https://belkavpn.com/), a VPN service. The API is not documented by the service: the call is known from [a community client](https://github.com/l0v3m0n3y/belkavpn), and needs no key.
+<h3 align="center">The proxy servers of BelkaVPN, in Go</h3>
+
+A Go client that lists the proxy servers of [BelkaVPN](https://belkavpn.com/), a VPN service, with their addresses and countries, and which of them are free. It needs no key.
+
+The API is not documented by the service: the call is known from [a community client](https://github.com/l0v3m0n3y/belkavpn), and needs no key.
 
 - `ListSocksServers` (`GET /socks`): every SOCKS5 proxy server of the service, each with its address, port, country and tier, `free` or `paid`.
 
@@ -59,6 +63,7 @@ The call takes no input, so nothing a caller passes makes it fail, and the speci
 ## Additional Information
 
 - [**Go Reference**](https://pkg.go.dev/github.com/go-api-libs/belkavpn): API documentation.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
 - [**API documentation**](https://github.com/l0v3m0n3y/belkavpn): The official API documentation.
 - [**OpenAPI Specification**](./api/openapi.json): The OpenAPI 3.1.0 specification.
 - [**freepublicapis.com**](https://freepublicapis.com/belkavpn-api): The catalog this library was started from.
